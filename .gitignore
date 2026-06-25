@@ -3,9 +3,7 @@
 # .env stays IGNORED — never push secrets to GitHub. Copy it across machines by hand.
 *.log
 .DS_Store
-.env
 .env.backup
-.env.production
 .phpactor.json
 .phpunit.result.cache
 /.codex
@@ -13,7 +11,6 @@
 /.idea
 /.nova
 /.phpunit.cache
-/.vscode
 /.zed
 /auth.json
 # /node_modules             <- tracked on purpose
@@ -28,3 +25,8 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
